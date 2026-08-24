@@ -1,0 +1,177 @@
+[0m16:13:32.418538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE0E2FFE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE3D618E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE3D609E0>]}
+
+
+============================== 16:13:32.625267 | d9927d75-6bd4-4b9f-944d-92ab64ecb28b ==============================
+[0m16:13:32.625267 [info ] [MainThread]: Running with dbt=1.12.3
+[0m16:13:32.627815 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\lenovo\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'log_path': 'logs'}
+[0m16:14:50.986909 [debug] [MainThread]: Starter project path: E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:14:51.157961 [info ] [MainThread]: Setting up your profile.
+[0m16:22:48.409701 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6CDF1AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6B433A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6D291CD0>]}
+
+
+============================== 16:22:48.421702 | 2176ff7b-c1c4-442d-afaf-1ca82f8b00d2 ==============================
+[0m16:22:48.421702 [info ] [MainThread]: Running with dbt=1.12.3
+[0m16:22:48.422704 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\lenovo\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m16:23:04.826939 [info ] [MainThread]: A project called handson_dbt already exists here.
+[0m16:23:04.833941 [debug] [MainThread]: Command `dbt init` succeeded at 16:23:04.832941 after 16.64 seconds
+[0m16:23:04.833941 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6CDF1AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6DD57FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6B8485C0>]}
+[0m16:23:04.834937 [debug] [MainThread]: Flushing usage events
+[0m16:23:06.310192 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:23:28.041973 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B89D8E6120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B89D8E7440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B89D8E7080>]}
+
+
+============================== 16:23:28.048976 | 90dafabb-bbc4-4737-a69f-24d8986b8c74 ==============================
+[0m16:23:28.048976 [info ] [MainThread]: Running with dbt=1.12.3
+[0m16:23:28.049976 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\lenovo\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m16:23:54.384241 [debug] [MainThread]: Starter project path: E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:23:54.463838 [info ] [MainThread]: Setting up your profile.
+[0m16:24:08.209521 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:24:08.210119 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:24:08.210119 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:26:56.610593 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m16:26:57.005700 [error] [MainThread]: Traceback (most recent call last):
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\cli\main.py", line 504, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\task\init.py", line 363, in run
+    self.setup_profile(profile_name)
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\task\init.py", line 265, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\task\init.py", line 182, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\task\init.py", line 166, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\task\init.py", line 132, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m16:26:57.113019 [debug] [MainThread]: Command `dbt init` failed at 16:26:57.108021 after 209.27 seconds
+[0m16:26:57.130046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B89BB6FE60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B8B0EBEFC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B8B0C29280>]}
+[0m16:26:57.138047 [debug] [MainThread]: Flushing usage events
+[0m16:26:58.620946 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:27:18.072628 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C361334A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C35FA8F20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C36133500>]}
+
+
+============================== 16:27:18.081285 | a70061d1-b3e3-428e-8011-320884264388 ==============================
+[0m16:27:18.081285 [info ] [MainThread]: Running with dbt=1.12.3
+[0m16:27:18.082212 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\lenovo\\.dbt', 'invocation_command': 'dbt init', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m16:28:00.621204 [debug] [MainThread]: Starter project path: E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:28:00.651201 [info ] [MainThread]: Setting up your profile.
+[0m16:28:04.575708 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:28:04.577710 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:28:04.577710 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:39:27.255104 [info ] [MainThread]: Profile handson_dbt_learning written to C:\Users\lenovo\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m16:39:27.400089 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m16:39:27.410214 [info ] [MainThread]: dbt version: 1.12.3
+[0m16:39:27.412230 [info ] [MainThread]: python version: 3.12.11
+[0m16:39:27.412230 [info ] [MainThread]: python path: E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Scripts\python.exe
+[0m16:39:27.414224 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m16:39:27.633046 [info ] [MainThread]: Using profiles dir at C:\Users\lenovo\.dbt
+[0m16:39:27.633046 [info ] [MainThread]: Using profiles.yml file at C:\Users\lenovo\.dbt\profiles.yml
+[0m16:39:27.634058 [info ] [MainThread]: Using dbt_project.yml file at E:\Akku Badmosh\Study\Data Engineering\LearningDBT\handson_dbt_learning\dbt_project.yml
+[0m16:39:27.634058 [info ] [MainThread]: adapter type: databricks
+[0m16:39:27.635143 [info ] [MainThread]: adapter version: 1.10.9
+[0m16:39:27.799426 [info ] [MainThread]: Configuration:
+[0m16:39:27.800441 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:39:27.800441 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:39:27.800441 [info ] [MainThread]: Required dependencies:
+[0m16:39:27.802209 [debug] [MainThread]: Executing "git --help"
+[0m16:39:28.356672 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:39:28.357683 [debug] [MainThread]: STDERR: "b''"
+[0m16:39:28.360187 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:39:28.360187 [info ] [MainThread]: Connection:
+[0m16:39:28.362195 [info ] [MainThread]:   host: dbc-fcba16ba-c0bb.cloud.databricks.com
+[0m16:39:28.362195 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/607ba35e23c4b297
+[0m16:39:28.362195 [info ] [MainThread]:   catalog: dbt_learning
+[0m16:39:28.362195 [info ] [MainThread]:   schema: default
+[0m16:39:28.367201 [info ] [MainThread]: Registered adapter: databricks=1.10.9
+[0m16:39:29.935014 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m16:39:29.937005 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m16:39:29.939003 [debug] [MainThread]: Using databricks connection "debug"
+[0m16:39:29.940526 [debug] [MainThread]: On debug: select 1 as id
+[0m16:39:29.940526 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:39:38.828662 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f19ee3-1ef7-1480-ad6d-0d9cd3c05b23) - Created
+[0m16:39:47.510251 [debug] [MainThread]: SQL status: OK in 17.570 seconds
+[0m16:39:47.523789 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f19ee3-1ef7-1480-ad6d-0d9cd3c05b23, command-id=01f19ee3-21dd-1d1d-a587-172369780288) - Closing
+[0m16:39:47.525785 [debug] [MainThread]: On debug: Close
+[0m16:39:47.526786 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f19ee3-1ef7-1480-ad6d-0d9cd3c05b23) - Closing
+[0m16:39:48.858784 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:39:48.860298 [info ] [MainThread]: [32mAll checks passed![0m
+[0m16:39:48.864306 [info ] [MainThread]: Your new dbt project "handson_dbt_learning" was created!
+Initialized new project in E:\Akku Badmosh\Study\Data Engineering\LearningDBT\handson_dbt_learning\handson_dbt_learning
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:39:48.878511 [debug] [MainThread]: Command `dbt init` succeeded at 16:39:48.875506 after 750.99 seconds
+[0m16:39:48.886038 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C35FA8F20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C37AF3530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C35AEF2C0>]}
+[0m16:39:48.892490 [debug] [MainThread]: Flushing usage events
+[0m16:39:50.965570 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:40:03.125277 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A91073A0C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A910DE86E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A9106B8860>]}
+
+
+============================== 16:40:03.133256 | f70d4f4e-0d1b-49c6-8fa0-6e6acf61581d ==============================
+[0m16:40:03.133256 [info ] [MainThread]: Running with dbt=1.12.3
+[0m16:40:03.134255 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\lenovo\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m16:40:03.189324 [info ] [MainThread]: dbt version: 1.12.3
+[0m16:40:03.190327 [info ] [MainThread]: python version: 3.12.11
+[0m16:40:03.191331 [info ] [MainThread]: python path: E:\Akku Badmosh\Study\Data Engineering\LearningDBT\.venv\Scripts\python.exe
+[0m16:40:03.192326 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m16:40:08.965865 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:40:08.965865 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:40:08.965865 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:40:12.353208 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m16:40:12.354208 [info ] [MainThread]: Using profiles dir at C:\Users\lenovo\.dbt
+[0m16:40:12.354208 [info ] [MainThread]: Using profiles.yml file at C:\Users\lenovo\.dbt\profiles.yml
+[0m16:40:12.355205 [info ] [MainThread]: Using dbt_project.yml file at E:\Akku Badmosh\Study\Data Engineering\LearningDBT\dbt_project.yml
+[0m16:40:12.356202 [info ] [MainThread]: Configuration:
+[0m16:40:12.356202 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m16:40:12.357205 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m16:40:12.357205 [info ] [MainThread]: Required dependencies:
+[0m16:40:12.357205 [debug] [MainThread]: Executing "git --help"
+[0m16:40:12.408887 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:40:12.410890 [debug] [MainThread]: STDERR: "b''"
+[0m16:40:12.410890 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:40:12.411970 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:40:12.412934 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m16:40:12.412934 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "netflix", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+
+[0m16:40:12.414026 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\Akku Badmosh\Study\Data Engineering\LearningDBT\dbt_project.yml> not found
+
+[0m16:40:12.416018 [debug] [MainThread]: Command `dbt debug` failed at 16:40:12.415034 after 9.63 seconds
+[0m16:40:12.416018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A923F37920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A923C62540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A9240404A0>]}
+[0m16:40:12.417021 [debug] [MainThread]: Flushing usage events
+[0m16:40:13.579333 [debug] [MainThread]: An error was encountered while trying to flush usage events

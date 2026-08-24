@@ -1,0 +1,24 @@
+handson_dbt_learning:
+  outputs:
+    dev:
+      catalog: dbt_learning
+      host: dbc-fcba16ba-c0bb.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/607ba35e23c4b297
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev
+netflix:
+  outputs:
+    dev:
+      account: MNHAHZB-YV01135
+      database: MOVIELENS
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: TRANSFORM
+      schema: DEV
+      threads: 1
+      type: snowflake
+      user: dbt
+      warehouse: COMPUTE_WH
+  target: dev
